@@ -9,6 +9,7 @@ scanned with [clang-analyzer](http://clang-analyzer.llvm.org).
 
 This can be done with:
 
+    ./configure --no-samples --no-tests
     make -s -j8 clean
     scan-build make -s -j8 DEFAULT_TARGET=shared_debug
 
