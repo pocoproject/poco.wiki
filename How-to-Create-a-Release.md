@@ -2,6 +2,17 @@ Creating a POCO release is quite simple, thanks to a few scripts.
 Generally, the following steps have to be performed in order to create a release.
 In the following we assume that the release is being created from the GitHub develop branch.
 
+## 0. Run Static Source Code Analysis
+
+If not done earlier, at least before creating a release the source code should be
+scanned with [clang-analyzer](http://clang-analyzer.llvm.org).
+
+This can be done with:
+
+    make -s -j8 clean
+    scan-build make -s -j8 DEFAULT_TARGET=shared_debug
+
+
 ## 1. Update the CHANGELOG and documentation.
 
 You'll need to update both the CHANGELOG file (in the repository root directory) and the 
