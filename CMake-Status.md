@@ -2,7 +2,7 @@ The following table summarizes the CMake status of all Poco components
 
 **This is work in progress**
 
-The columns have the follwing meenings:
+The columns have the follwing meanings:
 
 * Filelist complete: If all source files are included in the cmake build
 * Tests: If the components tests are CMake enabled
