@@ -3,13 +3,13 @@ Generally, the following steps have to be performed in order to create a MSI and
 In the following we assume that the release is being created from the GitHub develop branch.
 
 ## 1. Install the Oracle JDK 1.8
-Gradle itself is a large Java application the needs the Oracle JDK 1.8 to run.
+Gradle itself is a large Java application that needs the Oracle JDK 1.8 to run.
 
-## 2. Customize the gradle.properties
+## 2. Customize the gradle.properties file
 The gradle.properties defines various software's variable which need to be customized to match your private
-environment. Above each software's variable is defined a URL from where to download the tool. All softwares should be downloaded and installed to run the Gradle build.
+environment. Above each software's variable is defined a URL from where to download the tool. All softwares should be downloaded and installed to run the Gradle build, and variables customized so far.
 
-## 3. Very small little hack
+## 3. Very small little hack: pocomsg.h
 The Poco's Gradle defines 2 Poco specific plugins
 1. The CppUnitTest plugin used to build and lauch the unit test suites
 2. The WindowsMessageCompiler plugin used to compile the pocomsg.mc file
