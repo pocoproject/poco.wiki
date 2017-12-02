@@ -15,6 +15,23 @@ The Poco's Gradle defines 2 Poco specific plugins
 2. The WindowsMessageCompiler plugin used to compile the pocomsg.mc file
 Unfortunatly, the latest does not work. Thus, the little hack is to copy an existing Foundation/src/pocomsg.h to your <poco>/Foundation/src/pocomsg.h to compile without error Foundation.
 
-## 4. Build the MSI & NuGet package of Poco
-At your <poco> directory, run the following command:
-gradle\bin\gradle packaging
+## 5. Build the Poco binaries
+At your <poco> directory, execute: gradle\bin\gradle poco
+
+## 6. Build the Poco testsuites
+At your <poco> directory, execute: gradle\bin\gradle testsuite
+
+## 7. Build the Poco samples
+At your <poco> directory, execute: gradle\bin\gradle sample
+
+## 8. Run the Poco testsuites
+At your <poco> directory, execute: gradle\bin\gradle check -Ptest=-all
+
+## 9. Run a Poco testsuite
+At your <poco> directory, execute: gradle\bin\gradle Zip:testsuite:check -Ptest=-all
+
+## 10. Cover Poco 
+At your <poco> directory, execute: gradle\bin\gradle coverage
+
+## 11. Build the MSI & NuGet package of Poco in one command
+At your <poco> directory, execute: gradle\bin\gradle packaging
