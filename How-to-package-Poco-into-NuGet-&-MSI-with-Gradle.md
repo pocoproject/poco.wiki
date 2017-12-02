@@ -13,25 +13,25 @@ environment. Above each software's variable is defined a URL from where to downl
 The Poco's Gradle defines 2 Poco specific plugins
 1. The CppUnitTest plugin used to build and lauch the unit test suites
 2. The WindowsMessageCompiler plugin used to compile the pocomsg.mc file
-Unfortunatly, the latest does not work. Thus, the little hack is to copy an existing Foundation/src/pocomsg.h to your <poco>/Foundation/src/pocomsg.h to compile without error Foundation.
+Unfortunatly, the latest does not work. This little hack is to copy an existing `Foundation/src/pocomsg.h` to your `<poco>/Foundation/src/pocomsg.h` to compile Foundation without any error.
 
 ## 5. Build the Poco binaries
-At your <poco> directory, execute: `gradle\bin\gradle poco`
+At your `<poco>` directory, execute: `gradle\bin\gradle poco`
 
 ## 6. Build the Poco testsuites
-At your <poco> directory, execute: `gradle\bin\gradle testsuite`
+At your `<poco>` directory, execute: `gradle\bin\gradle testsuite`
 
 ## 7. Build the Poco samples
-At your <poco> directory, execute: `gradle\bin\gradle sample`
+At your `<poco>` directory, execute: `gradle\bin\gradle sample`
 
 ## 8. Run the Poco testsuites
-At your <poco> directory, execute: `gradle\bin\gradle check -Ptest=-all`
+At your `<poco>` directory, execute: `gradle\bin\gradle check -Ptest=-all`
 
 ## 9. Run a Poco testsuite
-At your <poco> directory, execute: `gradle\bin\gradle Zip:testsuite:check -Ptest=-all`
+At your `<poco>` directory, execute: `gradle\bin\gradle Zip:testsuite:check -Ptest=-all`
 
 ## 10. Cover Poco 
-At your <poco> directory, execute: `gradle\bin\gradle coverage`
+At your `<poco>` directory, execute: `gradle\bin\gradle coverage`
 
 ## 11. Build the MSI & NuGet package of Poco in one command
-At your <poco> directory, execute: `gradle\bin\gradle packaging`
+At your `<poco>` directory, execute: `gradle\bin\gradle packaging`
