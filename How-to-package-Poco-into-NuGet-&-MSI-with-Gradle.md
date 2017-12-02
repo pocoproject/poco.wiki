@@ -16,22 +16,22 @@ The Poco's Gradle defines 2 Poco specific plugins
 Unfortunatly, the latest does not work. Thus, the little hack is to copy an existing Foundation/src/pocomsg.h to your <poco>/Foundation/src/pocomsg.h to compile without error Foundation.
 
 ## 5. Build the Poco binaries
-At your <poco> directory, execute: gradle\bin\gradle poco
+At your <poco> directory, execute: `gradle\bin\gradle poco`
 
 ## 6. Build the Poco testsuites
-At your <poco> directory, execute: gradle\bin\gradle testsuite
+At your <poco> directory, execute: `gradle\bin\gradle testsuite`
 
 ## 7. Build the Poco samples
-At your <poco> directory, execute: gradle\bin\gradle sample
+At your <poco> directory, execute: `gradle\bin\gradle sample`
 
 ## 8. Run the Poco testsuites
-At your <poco> directory, execute: gradle\bin\gradle check -Ptest=-all
+At your <poco> directory, execute: `gradle\bin\gradle check -Ptest=-all`
 
 ## 9. Run a Poco testsuite
-At your <poco> directory, execute: gradle\bin\gradle Zip:testsuite:check -Ptest=-all
+At your <poco> directory, execute: `gradle\bin\gradle Zip:testsuite:check -Ptest=-all`
 
 ## 10. Cover Poco 
-At your <poco> directory, execute: gradle\bin\gradle coverage
+At your <poco> directory, execute: `gradle\bin\gradle coverage`
 
 ## 11. Build the MSI & NuGet package of Poco in one command
-At your <poco> directory, execute: gradle\bin\gradle packaging
+At your <poco> directory, execute: `gradle\bin\gradle packaging`
