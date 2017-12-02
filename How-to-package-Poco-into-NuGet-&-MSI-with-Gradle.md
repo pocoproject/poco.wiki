@@ -24,14 +24,23 @@ At your `<poco>` directory, execute: `gradle\bin\gradle testsuite`
 ## 7. Build the Poco samples
 At your `<poco>` directory, execute: `gradle\bin\gradle sample`
 
-## 8. Run the Poco testsuites
+## 8. Discover the Poco testsuites
+At your `<poco>` directory, execute: `gradle\bin\gradle check
+
+## 9. Run the Poco testsuites
 At your `<poco>` directory, execute: `gradle\bin\gradle check -Ptest=-all`
 
-## 9. Run a Poco testsuite
+## 10. Discover a Poco testsuite
+At your `<poco>` directory, execute: `gradle\bin\gradle Zip:testsuite:check
+
+## 11. Run a Poco testsuite
 At your `<poco>` directory, execute: `gradle\bin\gradle Zip:testsuite:check -Ptest=-all`
 
-## 10. Cover Poco 
+## 12. Run a Poco single unittest
+At your `<poco>` directory, execute: `gradle\bin\gradle Zip:testsuite:check -Ptest=testSingleFile`
+
+## 13. Cover Poco 
 At your `<poco>` directory, execute: `gradle\bin\gradle coverage`
 
-## 11. Build the MSI & NuGet package of Poco in one command
+## 14. Build the MSI & NuGet package of Poco in one command
 At your `<poco>` directory, execute: `gradle\bin\gradle packaging`
