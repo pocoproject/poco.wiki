@@ -99,4 +99,4 @@ The release should be tagged on the master branch:
 If you need to change the tag to incorporate last-minute changes, you can do that with:
 
     git tag -f -a poco-1.5.4-release -m 'Release 1.5.4'
-    git push origin master --tags
+    git push -f origin master --tags
