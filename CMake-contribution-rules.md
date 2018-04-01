@@ -19,7 +19,8 @@
 
 8. Specify the dependencies are **PRIVATE** or **PUBLIC**.<br>
    * **PRIVATE** Only used for this target<br>
-   * **PUBLIC**  Used for this target and all targets that link against it. This will also export into the xxxConfig.cmake for find_package().<br>
+   * **PUBLIC**  Used for this target and all targets that link against it. <br>
+                 This will also export into the `xxxConfig.cmake` for `find_package()`.<br>
    * **INTERFACE** Only used for targets that link against this library.<br>
 <pre>target_&lt;usage_requirement&gt;(&lt;target&gt;
    &lt;PRIVATE|PUBLIC|INTERFACE] &lt;lib&gt; ...
