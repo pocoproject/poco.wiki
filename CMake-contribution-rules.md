@@ -8,12 +8,14 @@
 
 4. Don't make any global changes!
 
-5. Always add Poco namespace alias for libraries like: `add_library(Poco::Foundation ALIAS foundation)`
+5. Always add Poco namespace alias for libraries.<br>
+   Like: `add_library(Poco::Foundation ALIAS foundation)`
 
 6. Don't pass **STATIC**/**SHARED** on `add_library()`, unless they cannot be built otherwise!<br>
    Leave the control of `BUILD_SHARED_LIBS` to the clients
 
-7. Link against namespaced targets: `target_link_libraries(crypto Poco::Foundation OpenSSL::Crypto)`
+7. Link against namespaced targets.<br>
+   Like: `target_link_libraries(crypto Poco::Foundation OpenSSL::Crypto)`
 
 8. Specify the dependencies are **PRIVATE** or **PUBLIC**.<br>
    * **PRIVATE** Only used for this target<br>
