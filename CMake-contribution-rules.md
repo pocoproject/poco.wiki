@@ -69,7 +69,7 @@ add_library(mylib ${sources})
     If it is not possilbe to avoid, add `POCO_` as prefix!
 
 20. Modern cmake is about targets and properties!<br>
-    Here an overview:<br><br>
+    Here an overview howto use:<br><br>
     **Constructors for targets**:<br>
         <p>`add_executable()`<br>
         `add_library()`<br></p>
