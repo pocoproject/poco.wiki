@@ -47,7 +47,7 @@ Congratulations, you have successfully built OpenSSL.
 
 # Build OpenSSL Static Libraries (64 bit)
 
-Launch a _VS2015 x86 Native Tools Command Prompt_ and _cd_ into a *freshly extracted* the _openssl-1.0.2o_ directory. *Do not build in the same directory as the 32-bit build.* Then run the following commands:
+Launch a _VS2015 x86 Native Tools Command Prompt_ and _cd_ into a **freshly extracted** the _openssl-1.0.2o_ directory. **Do not build in the same directory as the 32-bit build.** Then run the following commands:
 
 ## Configure OpenSSL
 
