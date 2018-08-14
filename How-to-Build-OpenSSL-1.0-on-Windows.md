@@ -71,5 +71,3 @@ This will install the libraries, executables and header files into the directory
 ```
 > nmake -f ms\nt.mak install
 ```
-
-Congratulations, you have successfully built OpenSSL.
