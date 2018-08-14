@@ -16,7 +16,7 @@ Download and install the following software packages:
   expand the GZip-compressed _.tar.gz_, then unpack the _openssl-1.0.2o.tar_ file, resulting in a directory named
   _openssl-1.0.2o_.
 
-# Build OpenSSL Static Libraries (32 bit)
+# Build OpenSSL Libraries (32 bit)
 
 Launch a _VS2015 x86 Native Tools Command Prompt_ and _cd_ into the _openssl-1.0.2o_ directory. Then run the following commands:
 
@@ -29,18 +29,32 @@ Configure OpenSSL to be installed into _C:\OpenSSL-Win32_. You can of course als
 > ms\do_ms
 ```
 
-## Build OpenSSL Libraries
+## Build OpenSSL Libraries (static)
 
 ```
 > nmake -f ms\nt.mak 
 ```
 
-## Install OpenSSL Libraries
+## Install OpenSSL Libraries (static)
 
 This will install the libraries, executables and header files into the directory specified in the Configure step.
 
 ```
 > nmake -f ms\nt.mak install
+```
+
+## Build OpenSSL Libraries (DLL)
+
+```
+> nmake -f ms\ntdll.mak 
+```
+
+## Install OpenSSL Libraries (DLL)
+
+This will install the libraries, executables and header files into the directory specified in the Configure step.
+
+```
+> nmake -f ms\ntdll.mak install
 ```
 
 Congratulations, you have successfully built OpenSSL.
@@ -58,16 +72,30 @@ Configure OpenSSL to be installed into _C:\OpenSSL-Win64_. You can of course als
 > ms\do_win64a
 ```
 
-## Build OpenSSL Libraries
+## Build OpenSSL Libraries (static)
 
 ```
 > nmake -f ms\nt.mak 
 ```
 
-## Install OpenSSL Libraries
+## Install OpenSSL Libraries (static)
 
 This will install the libraries, executables and header files into the directory specified in the Configure step.
 
 ```
 > nmake -f ms\nt.mak install
+```
+
+## Build OpenSSL Libraries (DLL)
+
+```
+> nmake -f ms\ntdll.mak 
+```
+
+## Install OpenSSL Libraries (DLL)
+
+This will install the libraries, executables and header files into the directory specified in the Configure step.
+
+```
+> nmake -f ms\ntdll.mak install
 ```
