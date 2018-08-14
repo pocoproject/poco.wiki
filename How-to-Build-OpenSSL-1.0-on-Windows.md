@@ -16,7 +16,7 @@ Download and install the following software packages:
   expand the GZip-compressed _.tar.gz_, then unpack the _openssl-1.0.2o.tar_ file, resulting in a directory named
   _openssl-1.0.2o_.
 
-# Build OpenSSL Static Libraries
+# Build OpenSSL Static Libraries (32 bit)
 
 Launch a _VS2015 x86 Native Tools Command Prompt_ and _cd_ into the _openssl-1.0.2o_ directory. Then run the following commands:
 
@@ -31,7 +31,34 @@ Configure OpenSSL to be installed into _C:\OpenSSL-Win32_. You can of course als
 
 ## Build OpenSSL Libraries
 
-This will take a couple of minutes.
+```
+> nmake -f ms\nt.mak 
+```
+
+## Install OpenSSL Libraries
+
+This will install the libraries, executables and header files into the directory specified in the Configure step.
+
+```
+> nmake -f ms\nt.mak install
+```
+
+Congratulations, you have successfully built OpenSSL.
+
+# Build OpenSSL Static Libraries (64 bit)
+
+Launch a _VS2015 x86 Native Tools Command Prompt_ and _cd_ into a *freshly extracted* the _openssl-1.0.2o_ directory. *Do not build in the same directory as the 32-bit build.* Then run the following commands:
+
+## Configure OpenSSL
+
+Configure OpenSSL to be installed into _C:\OpenSSL-Win64_. You can of course also specify a different directory.
+ 
+```
+> perl perl Configure VC-WIN64A --prefix=C:\OpenSSL-Win64
+> ms\do_win64a
+```
+
+## Build OpenSSL Libraries
 
 ```
 > nmake -f ms\nt.mak 
