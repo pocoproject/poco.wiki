@@ -54,7 +54,7 @@ Launch a _VS2015 x86 Native Tools Command Prompt_ and _cd_ into a **freshly extr
 Configure OpenSSL to be installed into _C:\OpenSSL-Win64_. You can of course also specify a different directory.
  
 ```
-> perl perl Configure VC-WIN64A --prefix=C:\OpenSSL-Win64
+> perl perl Configure VC-WIN64A no-asm --prefix=C:\OpenSSL-Win64
 > ms\do_win64a
 ```
 
