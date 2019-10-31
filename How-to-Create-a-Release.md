@@ -100,3 +100,7 @@ If you need to change the tag to incorporate last-minute changes, you can do tha
 
     git tag -f -a poco-1.5.4-release -m 'Release 1.5.4'
     git push -f origin master --tags
+
+## 7. Update Conan Packages
+
+This can now be done by submitting a pull request to [conan-center-index](https://github.com/conan-io/conan-center-index/tree/master/recipes) to have the binaries built  through the Conan infrastructure.
