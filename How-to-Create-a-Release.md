@@ -103,4 +103,4 @@ If you need to change the tag to incorporate last-minute changes, you can do tha
 
 ## 7. Update Conan Packages
 
-This can now be done by submitting a pull request to [conan-center-index](https://github.com/conan-io/conan-center-index/tree/master/recipes) to have the binaries built  through the Conan infrastructure.
+This can now be done by submitting a pull request to [conan-center-index](https://github.com/conan-io/conan-center-index/tree/master/recipes) to have the [binaries built by the Conan infrastructure](https://blog.conan.io/2019/09/04/A-new-binary-building-service-for-Conan-center-packages.html).
