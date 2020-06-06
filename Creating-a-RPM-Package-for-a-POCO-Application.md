@@ -5,6 +5,8 @@ To build the package with `rpmbuild`:
 $ rpmbuild -bb --define 'PSEDIR /SOMEROOTDIR' pocoServiceExample.spec
 ```
 
+## pocoServiceExample.spec
+
 ```
 Name: Poco Service Example
 Version: 1.0.0.0
