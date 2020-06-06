@@ -1,4 +1,4 @@
-Here is a RPM spec file template (`pocoServiceExample.spec`) for creating a RPM package for a POCO-based server application. Requires the systemd [.service](systemd-Service-File-for-POCO-ServerApplication) file. Contributed by Jeff Adams.
+Here is a RPM spec file template (`pocoServiceExample.spec`) for creating a RPM package for a POCO-based server application. Requires the systemd [pocoServiceExample.service](systemd-Service-File-for-POCO-ServerApplication) file. Contributed by Jeff Adams.
 
 To build the package with `rpmbuild`:
 ```
