@@ -1,4 +1,4 @@
-Here is a template for a systemd startup script for a server application based on Poco::Util::ServerApplication (contributed by Jeff Adams).
+Here is a template for a *systemd* service file for a server application based on `Poco::Util::ServerApplication` (contributed by Jeff Adams):
 
 ```
 [Unit]
