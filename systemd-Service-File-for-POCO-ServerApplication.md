@@ -1,5 +1,7 @@
 Here is a template for a *systemd* service file for a server application based on `Poco::Util::ServerApplication` (contributed by Jeff Adams):
 
+## pocoServiceExample.service
+
 ```
 [Unit]
 Description=Best Darn Poco Service Ever
