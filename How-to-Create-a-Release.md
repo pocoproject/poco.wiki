@@ -88,7 +88,7 @@ Merge the release changes into the master branch (either from the develop branch
 In most cases, you can simply merge the develop branch into the master branch, e.g.:
 
     git checkout master
-    git merge develop
+    git merge devel
     git push origin master
 
 The release should be tagged on the master branch:
