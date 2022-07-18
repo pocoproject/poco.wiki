@@ -16,19 +16,19 @@ This can be done with:
 
 ## 1. Update the CHANGELOG and documentation.
 
-You'll need to update both the CHANGELOG file (in the repository root directory) and the 
-Release Notes documentation page in doc/99100-ReleaseNotes.page. Please follow the format
+You'll need to update both the **CHANGELOG** file (in the repository root directory) and the 
+Release Notes documentation page in **doc/99100-ReleaseNotes.page**. Please follow the format
 used in the respective file. Generally, you can simply copy over the items from CHANGELOG
 into the Release Notes page (take care of proper indentation!), but make sure that any class 
 and method names in the Release Notes are fully qualified, so that the documentation generator 
 can create proper links. Also, add a "Incompatible Changes and Possible Transition Issues" 
 section if there are any changes that break backwards compatibility or otherwise require attention.
-While you're at it, also update the platform notes (99150-WindowsPlatformNotes.page, etc.), Acknowledgements and CONTRIBUTORS if necessary. 
+While you're at it, also update the platform notes (**99150-WindowsPlatformNotes.page**, etc.), **Acknowledgements** and **CONTRIBUTORS** if necessary. 
 
 ## 2. Update VERSION, DLLVersion.rc and libversion
 
-Update the VERSION file (also in the repository root directory) with the correct version number (e.g., 1.5.1). This file will be used by the release script. Also, update the DLLVersion.rc resource file for Windows DLL builds and the libversion file (shared library version number).
-While at it, make sure that Poco/Version.h also has the correct version number.
+Update the **VERSION** file (also in the repository root directory) with the correct version number (e.g., 1.5.1). This file will be used by the release script. Also, update the **DLLVersion.rc** resource file for Windows DLL builds and the **libversion** file (shared library version number).
+While at it, make sure that **Poco/Version.h** also has the correct version number.
 
 ## 3. Run The Release Script
 
