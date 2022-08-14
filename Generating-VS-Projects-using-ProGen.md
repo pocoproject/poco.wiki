@@ -20,7 +20,7 @@ Fixing Visual Studio 2017 project file: ..\Net\testsuite\TestSuite_vs150.vcxproj
 ```
 **NOTES**:
 - Step 4. must be done from the **VS Developer Command Prompt**
-- `ProGen` configuration should specify the same VS version as the Developer Command Prompt, in the abve case:
+- `ProGen` configuration should specify the same VS version as the Developer Command Prompt, for the above example:
 ```
 progen.postprocess.upgrade2008to2015.tool = ${system.env.VS150COMNTOOLS}\\..\\IDE\\DevEnv.exe
 ```
