@@ -14,7 +14,6 @@ This can be done with:
     make -s -j8 clean
     scan-build make -s -j8 DEFAULT_TARGET=shared_debug
 
-
 ## 1. Update the CHANGELOG and documentation.
 
 You'll need to update both the **CHANGELOG** file (in the repository root directory) and the 
@@ -30,6 +29,12 @@ While you're at it, also update the platform notes (**99150-WindowsPlatformNotes
 
 Update the **VERSION** file (also in the repository root directory) with the correct version number (e.g., 1.5.1). This file will be used by the release script. Also, update the **DLLVersion.rc** resource file for Windows DLL builds and the **libversion** file (shared library version number).
 While at it, make sure that **Poco/Version.h** also has the correct version number.
+
+***
+
+**Note:** Steps **3.** and **4.** are automated in GitHub [Publish Release](https://github.com/pocoproject/poco/actions/workflows/publish_release.yml) action. 
+
+***
 
 ## 3. Run The Release Script
 
@@ -76,6 +81,8 @@ to build the documentation package. The script should be run on OS X or Linux (i
     $POCO_BASE/releases/poco-1.5.1-all-doc.zip
 
 Copy these two files to the GitHub downloads repository as well.
+
+***
 
 ## 5. Update Website
 
