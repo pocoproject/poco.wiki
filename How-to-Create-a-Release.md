@@ -32,7 +32,7 @@ While at it, make sure that **Poco/Version.h** also has the correct version numb
 
 ***
 
-**Note:** Steps **3.** and **4.** are automated in GitHub [Publish Release](https://github.com/pocoproject/poco/actions/workflows/publish_release.yml) action. After that action successfully completes, proceed to [5. Update Website](https://github.com/pocoproject/poco/wiki/How-to-Create-a-Release#5-update-website)
+**Note:** Steps **3.** and **4.** are automated in GitHub [Publish Release](https://github.com/pocoproject/poco/actions/workflows/publish_release.yml) action and are only here for historical reasons. After that action successfully completes, proceed to [5. Update Website](https://github.com/pocoproject/poco/wiki/How-to-Create-a-Release#5-update-website)
 
 ***
 
