@@ -277,6 +277,7 @@ Driver          = /usr/lib/oracle/19.19/client64/lib/libsqora.so.19.1
 ```
 
 For Troubleshooting enable ODBC tracing by adding these two lines to the `/etc/odbcinst.ini`:
+
 (Make sure to remove these lines after development - tracing usually creates quite big files.)
 ```
 Trace=Yes
