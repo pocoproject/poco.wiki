@@ -276,12 +276,12 @@ Description     = Oracle ODBC driver for Oracle 19
 Driver          = /usr/lib/oracle/19.19/client64/lib/libsqora.so.19.1
 ```
 
-For Troubleshooting enable ODBC tracing by adding these two lines to the :
+For Troubleshooting enable ODBC tracing by adding these two lines to the `/etc/odbcinst.ini`:
+(Make sure to remove these lines after development - tracing usually creates quite big files.)
 ```
 Trace=Yes
 TraceFile=/tmp/odbctrace.log
 ```
-(Make sure to remove these lines after development - tracing usually creates quite big files.)
 
 To configure DSN connection, add configuration to `/etc/odbc.ini` by running:
 ```
