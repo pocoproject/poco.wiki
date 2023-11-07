@@ -10,8 +10,11 @@ This is achieved with the [ProGen](https://github.com/pocoproject/poco/tree/mast
 4. From the **VS Developer Command Prompt**, regenerate the project file, eg.:
 
 ```
-C:\poco\ProGen> bin64\progen.exe /tool=vs150 ..\Net\testsuite\TestSuite.progen
+C:\poco\ProGen> bin64\progen.exe /tool=vs[140|150|160|170] ..\Net\testsuite\TestSuite.progen
+```
 
+Output (for `vs150`):
+```
 Generating using templates from: C:\poco\ProGen\templates\vs150\Win32\testsuite\
 
 Postprocessing project file: ..\Net\testsuite\TestSuite_vs150.vcproj
