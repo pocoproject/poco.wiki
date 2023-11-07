@@ -177,8 +177,14 @@ curl https://packages.microsoft.com/config/debian/11/prod.list | sudo tee /etc/a
 #Debian 12
 curl https://packages.microsoft.com/config/debian/12/prod.list | sudo tee /etc/apt/sources.list.d/mssql-release.list
 
+For Debian 11 and below, run the following command.
+curl -sSL https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/microsoft.gpg > /dev/null
+
+For Debian 12 and above, run the following command.
+curl -sSL https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor | sudo tee /usr/share/keyrings/microsoft-prod.gpg > /dev/null
+
 sudo apt-get update
-sudo ACCEPT_EULA=Y apt-get install -y msodbcsql17
+sudo ACCEPT_EULA=Y apt-get install -y msodbcsql18
 # optional: for bcp and sqlcmd
 sudo ACCEPT_EULA=Y apt-get install -y mssql-tools
 echo 'export PATH="$PATH:/opt/mssql-tools/bin"' >> ~/.bashrc
@@ -270,11 +276,12 @@ Description     = Oracle ODBC driver for Oracle 19
 Driver          = /usr/lib/oracle/19.19/client64/lib/libsqora.so.19.1
 ```
 
-For Troubleshootig enable ODBC tracing by adding these two lines to the :
+For Troubleshooting enable ODBC tracing by adding these two lines to the :
 ```
 Trace=Yes
 TraceFile=/tmp/odbctrace.log
 ```
+(Make sure to remove these lines after development - tracing usually creates quite big files.)
 
 To configure DSN connection, add configuration to `/etc/odbc.ini` by running:
 ```
