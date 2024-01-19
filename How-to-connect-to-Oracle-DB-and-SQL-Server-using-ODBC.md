@@ -280,6 +280,7 @@ For Troubleshooting enable ODBC tracing by adding these two lines to the `/etc/o
 
 (Make sure to remove these lines after development - tracing usually creates quite big files.)
 ```
+[ODBC]
 Trace=Yes
 TraceFile=/tmp/odbctrace.log
 ```
